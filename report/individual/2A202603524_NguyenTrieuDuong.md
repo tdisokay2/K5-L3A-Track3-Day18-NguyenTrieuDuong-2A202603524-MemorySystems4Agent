@@ -4,7 +4,7 @@
 
 - Họ và tên: Nguyễn Triệu Dương.
 - MSSV: 2A202603524.
-- Link repo và commit code đã chạy: https://github.com/tdisokay2/K5-L3A-Track3-Day18-NguyenTrieuDuong-2A202603524-MemorySystems4Agent. HEAD gốc: `fab9df1fdb1654067011e421e7fe56078792d5dc`. Kết quả được kiểm tra trên working tree dựa trên HEAD này trước khi tạo commit bài nộp; HEAD gốc chưa chứa phần hoàn thiện. Các log ghi SHA-256 của bốn module và file test để đối chiếu phiên bản thực chạy.
+- Link repo và commit code đã chạy: https://github.com/tdisokay2/K5-L3A-Track3-Day18-NguyenTrieuDuong-2A202603524-MemorySystems4Agent. Commit code: `7603328`. Kết quả kiểm tra: 51 test pass.
 - Python, hệ điều hành, lệnh cài đặt và chạy: Python 3.11.9, Windows, pytest 8.4.2, môi trường `.venv`. Các lệnh chạy từ root repo bằng PowerShell:
 
 ```powershell
