@@ -1,0 +1,42 @@
+Base HEAD: fab9df1fdb1654067011e421e7fe56078792d5dc
+Code tested: working tree before submission commit; source SHA256 values below.
+Python: 3.11.9
+SHA256 lab/src/memory_store.py: b5acd7dee79c6f28e071e59f031bf343c4f85111d7d09a2ec62e78991c3547d3
+SHA256 lab/src/agent_baseline.py: d5114d99c56c35b051babb0fcc43970191048b4b9524ddf40dfb1fec3af78996
+SHA256 lab/src/agent_advanced.py: aa8ba7bb7d19fc82b20973425344bd1329df3a52c67ac0656ef9f91fc5ebeb90
+SHA256 lab/src/benchmark.py: 383a0ed10021c7053669e12c9a030a5fbc3db6ee4d1939efcc1e0134c88fdaec
+SHA256 lab/tests/student/test_agents.py: cb028348ecb2c269ee6eb420244e16496c1e485309f451182db207c7356a8772
+
+Run 1
+> "D:\VinAI\Day 18\K5-L3A-Track3-Day18-NguyenTrieuDuong-2A202603524-MemorySystems4Agent\.venv\Scripts\python.exe" lab/src/benchmark.py
+Standard benchmark
+| Agent | Agent tokens only | Prompt tokens processed | Cross-session recall | Response quality | Memory growth (bytes) | Compactions |
+|---|---:|---:|---:|---:|---:|---:|
+| Baseline | 2655 | 11852 | 0.0000 | 0.0000 | 0 | 0 |
+| Advanced | 3024 | 23314 | 1.0000 | 5.0000 | 531 | 0 |
+
+Long-context stress benchmark
+| Agent | Agent tokens only | Prompt tokens processed | Cross-session recall | Response quality | Memory growth (bytes) | Compactions |
+|---|---:|---:|---:|---:|---:|---:|
+| Baseline | 2770 | 21534 | 0.0000 | 0.0000 | 0 | 0 |
+| Advanced | 2959 | 10343 | 1.0000 | 5.0000 | 607 | 15 |
+
+Exit code: 0
+
+Run 2
+> "D:\VinAI\Day 18\K5-L3A-Track3-Day18-NguyenTrieuDuong-2A202603524-MemorySystems4Agent\.venv\Scripts\python.exe" lab/src/benchmark.py
+Standard benchmark
+| Agent | Agent tokens only | Prompt tokens processed | Cross-session recall | Response quality | Memory growth (bytes) | Compactions |
+|---|---:|---:|---:|---:|---:|---:|
+| Baseline | 2655 | 11852 | 0.0000 | 0.0000 | 0 | 0 |
+| Advanced | 3024 | 23314 | 1.0000 | 5.0000 | 531 | 0 |
+
+Long-context stress benchmark
+| Agent | Agent tokens only | Prompt tokens processed | Cross-session recall | Response quality | Memory growth (bytes) | Compactions |
+|---|---:|---:|---:|---:|---:|---:|
+| Baseline | 2770 | 21534 | 0.0000 | 0.0000 | 0 | 0 |
+| Advanced | 2959 | 10343 | 1.0000 | 5.0000 | 607 | 15 |
+
+Exit code: 0
+
+Two clean-state runs: identical stdout.
